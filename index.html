@@ -18,15 +18,24 @@
   <a href="notes.html">Notes</a>
 </nav>
   
-<p>Follow me! →
-    
-<a href="https://x.com/m44cat"target="_blank">
-    X (Twitter)
-</a>
-
-
-
+<h2>Contact</h2>
+<p>
+  E-mail: <span id="email">m44cat.nya [at] gmail.com</span><br>
+  X: <a href="https://x.com/m44cat">@m44cat</a>
 </p>
+<script>
+  (function () {
+    var user = "m44cat.nya";         
+    var domain = "gmail.com";  
+    var addr = user + "@" + domain;
+    var a = document.createElement("a");
+    a.href = "mailto:" + addr;
+    a.textContent = addr;
+    var el = document.getElementById("email");
+    el.textContent = "";
+    el.appendChild(a);
+  })();
+</script>
 
 </body>
 </html>
