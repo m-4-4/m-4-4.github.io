@@ -50,3 +50,32 @@ a:hover {
   font-family: "CMU Sans Serif", sans-serif;
   font-weight: 600;
 }
+
+.note-list {
+  list-style: none;
+  padding: 0;
+}
+
+.note-list li {
+  display: grid;
+  grid-template-columns: 11rem minmax(0, 1fr);
+  column-gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.note-list time {
+  white-space: nowrap;
+}
+
+.note-list small {
+  display: block;
+  color: #52635e;
+  font-size: 0.85rem;
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 600px) {
+  .note-list li {
+    grid-template-columns: 1fr;
+  }
+}
