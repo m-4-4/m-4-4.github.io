@@ -10,6 +10,12 @@ body {
   line-height: 1.8;
 }
 
+@media (min-width: 768px) {
+  .notes li {
+    white-space: nowrap;
+  }
+}
+
 
 h1 {
   margin: 0 0 1.25rem;
