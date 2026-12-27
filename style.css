@@ -7,13 +7,14 @@ body {
 
   background-color: #e0ffff;
   color: #292e2b;
-  font-family: "CMU Sans Serif",
-             "Hiragino Sans",
-             "Yu Gothic",
-             Meiryo,
-             sans-serif;
-  line-height: 1.8;
-}
+  font-family:
+  -apple-system,
+  BlinkMacSystemFont,
+  "Segoe UI",
+  "Hiragino Sans",
+  "Yu Gothic",
+  Meiryo,
+  sans-serif;
 
 @media (min-width: 768px) {
   .notes li {
@@ -21,6 +22,14 @@ body {
   }
 }
 
+  h1, h2, h3, h4, h5, h6 {
+  font-family:
+    "CMU Sans Serif",
+    "Hiragino Sans",
+    "Yu Gothic",
+    Meiryo,
+    sans-serif;
+}
 
 h1 {
   margin: 0 0 1.25rem;
