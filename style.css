@@ -1,3 +1,4 @@
+
 @import url("https://cdn.jsdelivr.net/npm/computer-modern@0.1.3/cmu-sans-serif.css");
 
 body {
@@ -7,22 +8,20 @@ body {
 
   background-color: #e0ffff;
   color: #292e2b;
-  font-family:
-  -apple-system,
-  BlinkMacSystemFont,
-  "Segoe UI",
-  "Hiragino Sans",
-  "Yu Gothic",
-  Meiryo,
-  sans-serif;
 
-@media (min-width: 768px) {
-  .notes li {
-    white-space: nowrap;
-  }
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Hiragino Sans",
+    "Yu Gothic",
+    Meiryo,
+    sans-serif;
+
+  line-height: 1.8;
 }
 
-  h1, h2, h3, h4, h5, h6 {
+h1, h2, h3, h4, h5, h6 {
   font-family:
     "CMU Sans Serif",
     "Hiragino Sans",
@@ -39,7 +38,6 @@ h1 {
   line-height: 1.3;
 }
 
-
 h2 {
   margin: 2rem 0 0.5rem;
   font-size: 1.25rem;
@@ -48,7 +46,6 @@ h2 {
 p {
   margin: 0.75rem 0;
 }
-
 
 a {
   color: #216653;
@@ -84,6 +81,12 @@ a:hover {
   color: #52635e;
   font-size: 0.85rem;
   margin-top: 0.2rem;
+}
+
+@media (min-width: 768px) {
+  .notes li {
+    white-space: nowrap;
+  }
 }
 
 @media (max-width: 600px) {
